@@ -17,7 +17,7 @@ ndhu-csie-HW/
 │   ├── data_structure/
 │   └── data_structure_lab/
 ├── y3-HW/
-│   ├── Network_Programming_Design/     # Network Programming: incremental shell / server project
+│   └── Network_Programming_Design/     # Network Programming: incremental shell / server project
 │       ├── working_dir/                # v1: shell, pipes, basic features
 │       ├── working_dir_2/              # v2: server and multi-user commands
 │       └── working_dir_3/              # v3: group and messaging features
