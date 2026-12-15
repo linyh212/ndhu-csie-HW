@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<bookstore>
+    <book id="B001" category="Programming">
+        <title>C Programming</title>
+        <author>James Smith</author>
+        <year>2023</year>
+        <price>45.00</price>
+    </book>
+    <book id="B002" category="Database">
+        <title>Database Systems</title>
+        <author>David Lee</author>
+        <year>2024</year>
+        <price>55.00</price>
+    </book>
+    <book id="B003" category="Programming">
+        <title>Java Programming</title>
+        <author>John Wang</author>
+        <year>2025</year>
+        <price>50.00</price>
+    </book>
+    <book id="B004" category="Networking">
+        <title>Computer Networks</title>
+        <author>Mary Chen</author>
+        <year>2023</year>
+        <price>60.00</price>
+    </book>
+    <book id="B005" category="Database">
+        <title>Learning SQL</title>
+        <author>Peter Lin</author>
+        <year>2025</year>
+        <price>40.00</price>
+    </book>
+    <book id="B006" category="Programming">
+        <title>Python Programming</title>
+        <author>Alice Brown</author>
+        <year>2026</year>
+        <price>35.00</price>
+    </book>
+</bookstore>

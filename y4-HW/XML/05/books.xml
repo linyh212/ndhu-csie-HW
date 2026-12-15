@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<catalog>
+    <book id="B001">
+        <title>計算機組織與設計：硬體/軟體介面 (RISC-V版)</title>
+        <author>David A. Patterson, John L. Hennessy</author>
+        <department>資訊工程學系 (CSIE)</department>
+        <price>1250</price>
+    </book>
+    <book id="B002">
+        <title>系統晶片設計實務</title>
+        <author>國立東華大學 資工系</author>
+        <department>國立東華大學 (NDHU)</department>
+        <price>880</price>
+    </book>
+    <book id="B003">
+        <title>XML 與 XSLT 資料轉換技術</title>
+        <author>王小明</author>
+        <department>資料庫系統實驗室</department>
+        <price>650</price>
+    </book>
+</catalog>
