@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<transactions>
+  <transaction Id="T01">
+    <name position="boss" sex="M">Tony Yao</name>
+    <product type="p01">computer</product>
+    <price currency="USD">499.00</price>
+    <cardno>TEST-0000-0001</cardno>
+  </transaction>
+  <transaction Id="T02">
+    <name position="staff" sex="F">Lin Mei</name>
+    <product type="p02">keyboard</product>
+    <price currency="TWD">765</price>
+    <cardno>TEST-0000-0002</cardno>
+  </transaction>
+</transactions>

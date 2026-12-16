@@ -1,0 +1,12 @@
+<order Id="ORD-2026">
+    <customer level="VIP">Chen Wei</customer>
+    <item>Mechanical Keyboard</item>
+    <amount Id="lab-917e160c-3d62-4256-9d7a-a2adfca4d2fe" currency="TWD">3500</amount>
+    <creditcard>4111-2222-3333-4444</creditcard>
+<ds:Signature xmlns:ds="http://www.w3.org/2000/09/xmldsig#"><ds:SignedInfo><ds:CanonicalizationMethod Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#"/><ds:SignatureMethod Algorithm="http://www.w3.org/2001/04/xmldsig-more#rsa-sha256"/><ds:Reference URI="#lab-917e160c-3d62-4256-9d7a-a2adfca4d2fe"><ds:Transforms><ds:Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature"/><ds:Transform Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#"/></ds:Transforms><ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"/><ds:DigestValue>+6Zi1aqGScIGjICMqqgIhYvorcc1T2pfyVgZaJBoqHM=</ds:DigestValue></ds:Reference></ds:SignedInfo><ds:SignatureValue>r3s5yzpOQAV0KNGoIhlHV+ikqiXsQFxkzjaMBbGdIjbT96ZuU69fyqgrQ5ah17qYpC/Sa5hPe+J8&#13;
+4uL7XGkz/6pvU2E0eXvaNHOrQf4ob9ahM7mWFo3vJ9Znlqsf4RWjA+6i7IT5Jhmep65wxDEmrdbp&#13;
+rxh/H+fJGJ1RmkwrK+eggHF+ipJVVNVmDK1v1uk8SRua9jt9FT+nU0o1zrGgI9NS3djU527NQW+x&#13;
+RH/ZhWMdB4WotsZe4x2F6ugwqJEWmT8EBq2Rt4Ih0ooyxj6ncBWnEVcrqhjSzUhDMEPxqxTuOlhK&#13;
+ow4KYlopiL7UtsVMBXiSsOwSoIsMcc2KwtUcZeMjpkIjO/bb6b2Ah4LEfbCIwAH/mdRF8xSIFSR5&#13;
+G6U655OD/wqVSOslmBJJOg0h7/eU/ADanKuWhUcObWS4FeV1r4Pc8qrSqe3U2ewKmrPPnpb88w4R&#13;
+n27DLnedn9fgOeLjUwOdDQ96MLZRb+Zy5gcj9y/gSzFENJvR3VipIrjm</ds:SignatureValue></ds:Signature></order>

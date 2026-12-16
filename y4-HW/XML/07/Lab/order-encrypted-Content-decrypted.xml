@@ -1,0 +1,6 @@
+<order Id="ORD-2026">
+    <customer level="VIP">Chen Wei</customer>
+    <item>Mechanical Keyboard</item>
+    <amount currency="TWD">3500</amount>
+    <creditcard>4111-2222-3333-4444</creditcard>
+</order>
