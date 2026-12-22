@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="languages.xslt"?>
+<languages>
+  <title>Programming Languages</title>
+  <lang type="Compiled">
+    <name>C++</name>
+    <use>競程、遊戲引擎、嵌入式系統</use>
+    <framework>STL / Unreal Engine</framework>
+  </lang>
+  <lang type="Interpreted">
+    <name>Python</name>
+    <use>AI、資料科學、自動化腳本</use>
+    <framework>PyTorch / FastAPI</framework>
+  </lang>
+  <lang type="Compiled (JVM)">
+    <name>Java</name>
+    <use>企業後端、Android 開發</use>
+    <framework>Spring Boot</framework>
+  </lang>
+  <lang type="Interpreted">
+    <name>JavaScript / TypeScript</name>
+    <use>前端網頁、全端開發</use>
+    <framework>React / Node.js</framework>
+  </lang>
+</languages>

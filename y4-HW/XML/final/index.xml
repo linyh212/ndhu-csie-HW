@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="index.xslt"?>
+<hub>
+  <title>CS Learning Hub</title>
+  <subtitle>資工系學習與資源指南</subtitle>
+  <page file="courses">Core Courses（必修課程地圖）</page>
+  <page file="languages">Programming Languages（程式語言比較）</page>
+  <page file="algorithms">Algorithms &amp; Complexity（常用演算法）</page>
+  <page file="resources">Study Resources（推薦學習資源）</page>
+</hub>

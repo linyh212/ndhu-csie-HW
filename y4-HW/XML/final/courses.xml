@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="courses.xslt"?>
+<courses>
+  <title>Core Courses</title>
+  <course year="大一" credits="3">
+    <name>程式設計 (C/C++)</name>
+    <field>基礎程式</field>
+    <desc>指標、記憶體管理、陣列與基本語法。</desc>
+  </course>
+  <course year="大二" credits="3">
+    <name>資料結構</name>
+    <field>理論基礎</field>
+    <desc>Linked List、Stack、Queue、Tree 與 Graph。</desc>
+  </course>
+  <course year="大二" credits="3">
+    <name>計算機組織</name>
+    <field>硬體架構</field>
+    <desc>CPU 管線、組合語言、快取記憶體。</desc>
+  </course>
+  <course year="大三" credits="3">
+    <name>作業系統</name>
+    <field>系統軟體</field>
+    <desc>排程、死結、同步機制與虛擬記憶體。</desc>
+  </course>
+</courses>

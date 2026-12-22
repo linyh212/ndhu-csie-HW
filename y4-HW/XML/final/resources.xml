@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="resources.xslt"?>
+<resources>
+  <title>Study Resources</title>
+  <item>
+    <name>LeetCode</name>
+    <desc>演算法刷題與面試準備必備平台，涵蓋陣列、動態規劃、圖論等經典題型。</desc>
+  </item>
+  <item>
+    <name>GitHub</name>
+    <desc>程式碼版本控制、開源專案協作與個人作品集展示的最佳平台。</desc>
+  </item>
+  <item>
+    <name>VisuAlgo</name>
+    <desc>用動畫視覺化資料結構與演算法執行過程，非常適合搭配資料結構課程理解。</desc>
+  </item>
+  <item>
+    <name>MDN Web Docs</name>
+    <desc>最完整且權威的 HTML、CSS、JavaScript 與 Web 技術參考文件。</desc>
+  </item>
+</resources>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="algorithms.xslt"?>
+<algorithms>
+  <title>Algorithms &amp; Complexity</title>
+  <algo category="Searching">
+    <name>Binary Search（二分搜尋）</name>
+    <time>O(log n)</time>
+    <note>資料必須事先排序，每次排除一半搜尋範圍。</note>
+  </algo>
+  <algo category="Sorting">
+    <name>Merge Sort（合併排序）</name>
+    <time>O(n log n)</time>
+    <note>使用 Divide and Conquer，屬於穩定排序。</note>
+  </algo>
+  <algo category="Graph">
+    <name>Dijkstra's Algorithm</name>
+    <time>O((V + E) log V)</time>
+    <note>找出無負權重圖中單一來源到各點的最短路徑。</note>
+  </algo>
+  <algo category="DP">
+    <name>0/1 Knapsack（背包問題）</name>
+    <time>O(nW)</time>
+    <note>經典動態規劃問題，求解容量限制下的最大價值。</note>
+  </algo>
+</algorithms>
