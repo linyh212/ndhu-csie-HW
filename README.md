@@ -26,6 +26,7 @@ ndhu-csie-HW/
     └── system_programming/             # System Programming (SIC assembler & simulator)
         ├── HW1/                        # Two-pass SIC assembler
         └── HW2/                        # SIC simulator
+```
 
 ## Usage
 
