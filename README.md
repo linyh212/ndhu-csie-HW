@@ -22,9 +22,10 @@ ndhu-csie-HW/
 │       ├── working_dir_2/              # v2: server and multi-user commands
 │       └── working_dir_3/              # v3: group and messaging features
 └── y4-HW/
-    ├── XML/                            # XML: DTD/XSD validation, data generation
-    └── system_programming/
-```
+    ├── XML/                            # XML: DTD/XSD, XSLT, DOM, Security & projects
+    └── system_programming/             # System Programming (SIC assembler & simulator)
+        ├── HW1/                        # Two-pass SIC assembler
+        └── HW2/                        # SIC simulator
 
 ## Usage
 
